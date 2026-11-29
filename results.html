@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flash Card Study Tool - Results</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Flash Card Study &amp; Quiz Tool</h1>
+        <p>Quiz Results</p>
+    </header>
+
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="create.html">Create Flashcards</a>
+        <a href="study.html">Study</a>
+        <a href="quiz.html">Quiz</a>
+        <a href="results.html" class="active">Results</a>
+    </nav>
+
+    <main>
+        <section id="score-summary">
+            <h2>Quiz: CPSC 349 - HTML</h2>
+            <div class="score-box">
+                <div class="big">75%</div>
+                <div>3 / 4 correct</div>
+            </div>
+            <p><strong>Nice work!</strong> Review the question you missed below.</p>
+        </section>
+
+        <section>
+            <h2>Review Answers</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Question</th>
+                        <th>Your Answer</th>
+                        <th>Correct Answer</th>
+                        <th>Result</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>What does HTML stand for?</td>
+                        <td>HyperText Markup Language</td>
+                        <td>HyperText Markup Language</td>
+                        <td class="correct">Correct</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Which tag creates an ordered list?</td>
+                        <td>&lt;ul&gt;</td>
+                        <td>&lt;ol&gt;</td>
+                        <td class="wrong">Wrong</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>What does the &lt;th&gt; tag do?</td>
+                        <td>Defines a header cell in a table</td>
+                        <td>Defines a header cell in a table</td>
+                        <td class="correct">Correct</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Where does a GET form put its data?</td>
+                        <td>In the URL</td>
+                        <td>In the URL query string</td>
+                        <td class="correct">Correct</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>Overall Progress</h2>
+            <div class="row">
+                <div class="box">
+                    <p>Cards studied</p>
+                    <div class="progress-outer">
+                        <div class="progress-inner" style="width: 70%;">7 / 10</div>
+                    </div>
+                </div>
+                <div class="box">
+                    <p>Quiz score</p>
+                    <div class="progress-outer">
+                        <div class="progress-inner" style="width: 75%;">75%</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="center">
+            <a href="quiz.html" class="button">Retake Quiz</a>
+            <a href="study.html" class="button gray">Study Again</a>
+            <a href="home.html" class="button gray">Home</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Flash Card Study Tool - Max You &amp; Jared Torii</p>
+    </footer>
+</body>
+</html>

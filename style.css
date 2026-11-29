@@ -1,0 +1,316 @@
+/* Flash Card Study and Quiz Tool - shared styles */
+
+/* Universal selector */
+* {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ---------- Type selectors ---------- */
+body {
+    margin: 0;
+    background-color: #f2f4f8;
+    color: #333333;
+}
+
+header {
+    background-color: steelblue;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Descendant selectors */
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+header p {
+    margin: 5px 0 0 0;
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 10px;
+    background-color: #2f4f6f;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    padding: 8px 15px;
+}
+
+/* Pseudo class */
+nav a:hover {
+    background-color: steelblue;
+}
+
+/* Hybrid selector (element + class) */
+nav a.active {
+    background-color: steelblue;
+    font-weight: bold;
+}
+
+main {
+    width: 800px;
+    margin: 20px auto;
+}
+
+section {
+    background-color: white;
+    border: 1px solid #cccccc;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: steelblue;
+    margin-top: 0;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    color: #777777;
+    font-size: 14px;
+}
+
+table {
+    width: 100%;
+}
+
+th {
+    border: 1px solid #cccccc;
+    padding: 10px;
+    text-align: left;
+    background-color: #e6eef6;
+}
+
+td {
+    border: 1px solid #cccccc;
+    padding: 10px;
+    text-align: left;
+}
+
+select {
+    width: 100%;
+    padding: 8px;
+    font-size: 16px;
+}
+
+/* ---------- Class selectors ---------- */
+.button {
+    display: inline-block;
+    background-color: steelblue;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+}
+
+.button:hover {
+    background-color: #2f4f6f;
+}
+
+/* Used together with .button, e.g. class="button gray" */
+.gray {
+    background-color: #888888;
+}
+
+.row {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.row .box {
+    flex-grow: 1;
+    flex-basis: 0;
+}
+
+.center {
+    text-align: center;
+}
+
+/* ---------- Home page ---------- */
+.set-card {
+    border: 1px solid #cccccc;
+    padding: 15px;
+    background-color: #fafafa;
+}
+
+.set-card h3 {
+    margin-top: 0;
+}
+
+.links {
+    display: flex;
+    gap: 10px;
+}
+
+/* ---------- Progress bar ---------- */
+.progress-outer {
+    width: 100%;
+    height: 25px;
+    background-color: #dddddd;
+}
+
+/* The width of this bar is set with inline CSS on each page */
+.progress-inner {
+    height: 25px;
+    background-color: mediumseagreen;
+    color: white;
+    font-size: 14px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ---------- Create page form ---------- */
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+/* Text boxes: 100% minus the padding (8px + 8px) and border (1px + 1px) */
+.field {
+    width: calc(100% - 18px);
+    padding: 8px;
+    font-size: 16px;
+    border: 1px solid #aaaaaa;
+}
+
+.card-input {
+    border: 1px dashed #aaaaaa;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+/* ---------- Study page flashcard ---------- */
+/* Same idea as the triangle homework: center the card in a display area */
+.flashcard-area {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 300px;
+    border: 2px solid #cccccc;
+    background-color: #fafafa;
+}
+
+.flashcard {
+    width: 80%;
+    height: 200px;
+    background-color: white;
+    border: 2px solid steelblue;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.flashcard .label {
+    color: #888888;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.flashcard .text {
+    font-size: 24px;
+    text-align: center;
+}
+
+/* Back side of a card (comes after .flashcard so its color wins) */
+.back {
+    background-color: #e6eef6;
+}
+
+.card-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+}
+
+/* ---------- Quiz page ---------- */
+.question {
+    border-bottom: 1px solid #dddddd;
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+}
+
+.question p {
+    font-weight: bold;
+}
+
+/* ---------- Results page ---------- */
+.score-box {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    height: 150px;
+    margin: 0 auto 20px auto;
+    border: 8px solid mediumseagreen;
+}
+
+.score-box .big {
+    font-size: 48px;
+    font-weight: bold;
+    color: mediumseagreen;
+}
+
+.correct {
+    color: green;
+    font-weight: bold;
+}
+
+.wrong {
+    color: crimson;
+    font-weight: bold;
+}
+
+/* ID selector */
+#score-summary {
+    text-align: center;
+}
+
+/* ---------- Media queries ---------- */
+/* Tablets and small laptops */
+@media (max-width: 850px) {
+    main {
+        width: auto;
+        margin: 20px 16px;
+    }
+
+    .row {
+        flex-direction: column;
+    }
+}
+
+/* Phones */
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    th {
+        padding: 5px;
+        font-size: 14px;
+    }
+
+    td {
+        padding: 5px;
+        font-size: 14px;
+    }
+}

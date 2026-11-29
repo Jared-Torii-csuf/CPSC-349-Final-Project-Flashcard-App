@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flash Card Study Tool - Create Flashcards</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Flash Card Study &amp; Quiz Tool</h1>
+        <p>Create a new flashcard set</p>
+    </header>
+
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="create.html" class="active">Create Flashcards</a>
+        <a href="study.html">Study</a>
+        <a href="quiz.html">Quiz</a>
+        <a href="results.html">Results</a>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Create Flashcard Set</h2>
+
+            <form action="study.html" method="GET">
+                <div class="form-group">
+                    <label for="setName">Set Name:</label>
+                    <input type="text" id="setName" name="setName" class="field" value="CPSC 349 - HTML">
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Subject:</label>
+                    <select id="subject" name="subject">
+                        <option value="cs">Computer Science</option>
+                        <option value="math">Mathematics</option>
+                        <option value="language">Language</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <h3>Cards</h3>
+
+                <div class="card-input">
+                    <div class="row">
+                        <div class="form-group box">
+                            <label for="front1">Card 1 - Front (Term)</label>
+                            <input type="text" id="front1" name="front" class="field" value="What does HTML stand for?">
+                        </div>
+                        <div class="form-group box">
+                            <label for="back1">Card 1 - Back (Definition)</label>
+                            <input type="text" id="back1" name="back" class="field" value="HyperText Markup Language">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-input">
+                    <div class="row">
+                        <div class="form-group box">
+                            <label for="front2">Card 2 - Front (Term)</label>
+                            <input type="text" id="front2" name="front" class="field">
+                        </div>
+                        <div class="form-group box">
+                            <label for="back2">Card 2 - Back (Definition)</label>
+                            <input type="text" id="back2" name="back" class="field">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-input">
+                    <div class="row">
+                        <div class="form-group box">
+                            <label for="front3">Card 3 - Front (Term)</label>
+                            <input type="text" id="front3" name="front" class="field">
+                        </div>
+                        <div class="form-group box">
+                            <label for="back3">Card 3 - Back (Definition)</label>
+                            <input type="text" id="back3" name="back" class="field">
+                        </div>
+                    </div>
+                </div>
+
+                <p>
+                    <a href="create.html" class="button gray">+ Add Another Card</a>
+                </p>
+
+                <div class="form-group">
+                    <input type="checkbox" id="shuffle" name="shuffle" value="yes">
+                    <label for="shuffle" style="display: inline;">Shuffle cards when studying</label>
+                </div>
+
+                <button type="submit" class="button">Save Set</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Flash Card Study Tool - Max You &amp; Jared Torii</p>
+    </footer>
+</body>
+</html>

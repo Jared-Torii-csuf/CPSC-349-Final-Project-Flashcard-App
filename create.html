@@ -22,65 +22,33 @@
         <section>
             <h2>Create Flashcard Set</h2>
 
-            <form action="study.html" method="GET">
+            <!-- create.js handles the submit event, so the page does not reload -->
+            <form id="createForm">
                 <div class="form-group">
                     <label for="setName">Set Name:</label>
-                    <input type="text" id="setName" name="setName" class="field" value="CPSC 349 - HTML">
+                    <input type="text" id="setName" name="setName" class="field">
                 </div>
 
                 <div class="form-group">
                     <label for="subject">Subject:</label>
                     <select id="subject" name="subject">
-                        <option value="cs">Computer Science</option>
-                        <option value="math">Mathematics</option>
-                        <option value="language">Language</option>
-                        <option value="other">Other</option>
+                        <option value="Computer Science">Computer Science</option>
+                        <option value="Mathematics">Mathematics</option>
+                        <option value="Science">Science</option>
+                        <option value="Language">Language</option>
+                        <option value="History">History</option>
+                        <option value="Other">Other</option>
                     </select>
                 </div>
 
                 <h3>Cards</h3>
+                <p id="cardCount">0 cards</p>
 
-                <div class="card-input">
-                    <div class="row">
-                        <div class="form-group box">
-                            <label for="front1">Card 1 - Front (Term)</label>
-                            <input type="text" id="front1" name="front" class="field" value="What does HTML stand for?">
-                        </div>
-                        <div class="form-group box">
-                            <label for="back1">Card 1 - Back (Definition)</label>
-                            <input type="text" id="back1" name="back" class="field" value="HyperText Markup Language">
-                        </div>
-                    </div>
-                </div>
-
-                <div class="card-input">
-                    <div class="row">
-                        <div class="form-group box">
-                            <label for="front2">Card 2 - Front (Term)</label>
-                            <input type="text" id="front2" name="front" class="field">
-                        </div>
-                        <div class="form-group box">
-                            <label for="back2">Card 2 - Back (Definition)</label>
-                            <input type="text" id="back2" name="back" class="field">
-                        </div>
-                    </div>
-                </div>
-
-                <div class="card-input">
-                    <div class="row">
-                        <div class="form-group box">
-                            <label for="front3">Card 3 - Front (Term)</label>
-                            <input type="text" id="front3" name="front" class="field">
-                        </div>
-                        <div class="form-group box">
-                            <label for="back3">Card 3 - Back (Definition)</label>
-                            <input type="text" id="back3" name="back" class="field">
-                        </div>
-                    </div>
-                </div>
+                <!-- Card inputs are created by create.js -->
+                <div id="cardList"></div>
 
                 <p>
-                    <a href="create.html" class="button gray">+ Add Another Card</a>
+                    <button type="button" id="addCardButton" class="button gray">+ Add Another Card</button>
                 </p>
 
                 <div class="form-group">
@@ -88,13 +56,18 @@
                     <label for="shuffle" style="display: inline;">Shuffle cards when studying</label>
                 </div>
 
+                <p id="createMessage" class="message"></p>
+
                 <button type="submit" class="button">Save Set</button>
             </form>
         </section>
     </main>
 
     <footer>
-        <p>&copy; 2026 Flash Card Study Tool - Max You &amp; Jared Torii</p>
+        <p>Flash Card Study Tool - Max You &amp; Jared Torii</p>
     </footer>
+
+    <script src="common.js"></script>
+    <script src="create.js"></script>
 </body>
 </html>

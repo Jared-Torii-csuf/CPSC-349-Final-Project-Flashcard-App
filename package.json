@@ -1,0 +1,12 @@
+{
+  "name": "flashcard-study-tool",
+  "version": "2.0.1",
+  "description": "CPSC 349 Final Project - Flash Card Study and Quiz Tool (Milestone 2)",
+  "type": "module",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node --experimental-sqlite server.js"
+  }
+}

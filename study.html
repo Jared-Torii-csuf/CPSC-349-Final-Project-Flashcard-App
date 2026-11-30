@@ -20,46 +20,59 @@
 
     <main>
         <section>
-            <h2>CPSC 349 - HTML</h2>
+            <div class="form-group">
+                <label for="setSelect">Flashcard Set:</label>
+                <select id="setSelect"></select>
+            </div>
 
-            <!-- Progress tracker -->
-            <p>Progress: Card 7 of 10</p>
+            <h2 id="setTitle">Loading...</h2>
+
+            <!-- Progress tracker (updated by study.js) -->
+            <p id="progressText">Progress: Card 0 of 0</p>
             <div class="progress-outer">
-                <div class="progress-inner" style="width: 70%;">70%</div>
+                <div id="progressBar" class="progress-inner" style="width: 0%;"></div>
             </div>
         </section>
 
-        <section>
+        <section id="cardSection">
             <!-- Front and back of the current card, side by side -->
             <div class="row">
                 <div class="box">
                     <div class="flashcard-area">
                         <div class="flashcard">
                             <div class="label">FRONT</div>
-                            <div class="text">What does the &lt;th&gt; tag do?</div>
+                            <div id="frontText" class="text"></div>
                         </div>
                     </div>
                 </div>
                 <div class="box">
                     <div class="flashcard-area">
-                        <div class="flashcard back">
+                        <!-- Click the back of the card to show or hide the answer -->
+                        <div id="backCard" class="flashcard back clickable">
                             <div class="label">BACK</div>
-                            <div class="text">Defines a header cell in a table</div>
+                            <div id="backText" class="text"></div>
+                            <div id="backHint" class="hint"></div>
                         </div>
                     </div>
                 </div>
             </div>
 
             <div class="card-controls">
-                <a href="study.html" class="button gray">&lt; Previous</a>
-                <span>Card 7 / 10</span>
-                <a href="study.html" class="button">Next &gt;</a>
+                <button id="prevButton" class="button gray">&lt; Previous</button>
+                <span id="cardCounter">Card 0 / 0</span>
+                <button id="nextButton" class="button">Next &gt;</button>
             </div>
+
+            <p class="center">
+                <button id="flipButton" class="button gray">Show Answer</button>
+                <button id="shuffleButton" class="button gray">Shuffle</button>
+            </p>
+            <p class="center small-text">Tip: use the left and right arrow keys to move between cards.</p>
         </section>
 
-        <section>
+        <section id="ratingSection">
             <h2>How well did you know this card?</h2>
-            <form action="study.html" method="GET">
+            <form id="ratingForm">
                 <input type="radio" id="knew" name="rating" value="knew">
                 <label for="knew">I knew it</label>
                 <input type="radio" id="almost" name="rating" value="almost">
@@ -69,16 +82,21 @@
                 <br><br>
                 <button type="submit" class="button">Save</button>
             </form>
+            <p id="ratingMessage" class="message"></p>
+            <p id="ratingSummary"></p>
         </section>
 
         <section class="center">
             <p>Finished studying?</p>
-            <a href="quiz.html" class="button">Take the Quiz</a>
+            <a id="quizLink" href="quiz.html" class="button">Take the Quiz</a>
         </section>
     </main>
 
     <footer>
-        <p>&copy; 2026 Flash Card Study Tool - Max You &amp; Jared Torii</p>
+        <p>Flash Card Study Tool - Max You &amp; Jared Torii</p>
     </footer>
+
+    <script src="common.js"></script>
+    <script src="study.js"></script>
 </body>
 </html>

@@ -314,3 +314,126 @@ select {
         font-size: 14px;
     }
 }
+
+
+/* =====================================================
+   Milestone 2 - styles for the dynamic (JavaScript) parts
+   ===================================================== */
+
+/* Heading with buttons on the right (Home: Edit / Cancel) */
+.section-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Set cards created by home.js - any number of sets */
+.set-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Width minus the gap share and the card's own padding + border (15px + 1px on each side = 32px) */
+.set-list .set-card {
+    flex: 0 0 calc(33.33% - 46px);
+}
+
+@media (max-width: 850px) {
+    .set-list .set-card {
+        flex: 0 0 calc(50% - 42px);
+    }
+}
+
+@media (max-width: 600px) {
+    .set-list .set-card {
+        flex: 0 0 calc(100% - 32px);
+    }
+
+    .section-top {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+.delete-label {
+    display: block;
+    color: crimson;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.small-text {
+    font-size: 14px;
+    color: #777777;
+}
+
+.danger {
+    background-color: crimson;
+}
+
+.button:disabled {
+    background-color: #bbbbbb;
+}
+
+/* Messages written by JavaScript */
+.message {
+    font-weight: bold;
+}
+
+.error {
+    color: crimson;
+}
+
+.success {
+    color: green;
+}
+
+.info {
+    color: steelblue;
+}
+
+.banner {
+    background-color: #fff0f0;
+    border: 1px solid crimson;
+    padding: 10px;
+}
+
+/* Create page: card inputs added by create.js */
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.small-button {
+    padding: 5px 10px;
+    font-size: 14px;
+}
+
+.input-error {
+    border: 2px solid crimson;
+    background-color: #fff0f0;
+}
+
+/* Study page: back of the card can be clicked */
+.clickable {
+    cursor: pointer;
+}
+
+.hidden-answer .text {
+    color: #999999;
+}
+
+.hint {
+    color: #777777;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+/* Quiz page: question left blank on submit */
+.question.unanswered {
+    border: 2px solid crimson;
+    padding: 10px;
+}

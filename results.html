@@ -20,16 +20,20 @@
 
     <main>
         <section id="score-summary">
-            <h2>Quiz: CPSC 349 - HTML</h2>
-            <div class="score-box">
-                <div class="big">75%</div>
-                <div>3 / 4 correct</div>
+            <h2 id="resultTitle">Loading results...</h2>
+            <div id="scoreBox" class="score-box">
+                <div id="scorePercent" class="big">--</div>
+                <div id="scoreCount"></div>
             </div>
-            <p><strong>Nice work!</strong> Review the question you missed below.</p>
+            <p id="scoreMessage"></p>
         </section>
 
-        <section>
+        <section id="reviewSection">
             <h2>Review Answers</h2>
+            <p>
+                <input type="checkbox" id="missedOnly">
+                <label for="missedOnly">Show only the questions I missed</label>
+            </p>
             <table>
                 <thead>
                     <tr>
@@ -40,66 +44,42 @@
                         <th>Result</th>
                     </tr>
                 </thead>
-                <tbody>
-                    <tr>
-                        <td>1</td>
-                        <td>What does HTML stand for?</td>
-                        <td>HyperText Markup Language</td>
-                        <td>HyperText Markup Language</td>
-                        <td class="correct">Correct</td>
-                    </tr>
-                    <tr>
-                        <td>2</td>
-                        <td>Which tag creates an ordered list?</td>
-                        <td>&lt;ul&gt;</td>
-                        <td>&lt;ol&gt;</td>
-                        <td class="wrong">Wrong</td>
-                    </tr>
-                    <tr>
-                        <td>3</td>
-                        <td>What does the &lt;th&gt; tag do?</td>
-                        <td>Defines a header cell in a table</td>
-                        <td>Defines a header cell in a table</td>
-                        <td class="correct">Correct</td>
-                    </tr>
-                    <tr>
-                        <td>4</td>
-                        <td>Where does a GET form put its data?</td>
-                        <td>In the URL</td>
-                        <td>In the URL query string</td>
-                        <td class="correct">Correct</td>
-                    </tr>
+                <!-- Rows are created by results.js -->
+                <tbody id="reviewRows">
                 </tbody>
             </table>
         </section>
 
-        <section>
+        <section id="progressSection">
             <h2>Overall Progress</h2>
             <div class="row">
                 <div class="box">
-                    <p>Cards studied</p>
+                    <p>Cards you know in this set</p>
                     <div class="progress-outer">
-                        <div class="progress-inner" style="width: 70%;">7 / 10</div>
+                        <div id="knownBar" class="progress-inner" style="width: 0%;"></div>
                     </div>
                 </div>
                 <div class="box">
                     <p>Quiz score</p>
                     <div class="progress-outer">
-                        <div class="progress-inner" style="width: 75%;">75%</div>
+                        <div id="scoreBar" class="progress-inner" style="width: 0%;"></div>
                     </div>
                 </div>
             </div>
         </section>
 
         <section class="center">
-            <a href="quiz.html" class="button">Retake Quiz</a>
-            <a href="study.html" class="button gray">Study Again</a>
+            <a id="retakeLink" href="quiz.html" class="button">Retake Quiz</a>
+            <a id="studyLink" href="study.html" class="button gray">Study Again</a>
             <a href="home.html" class="button gray">Home</a>
         </section>
     </main>
 
     <footer>
-        <p>&copy; 2026 Flash Card Study Tool - Max You &amp; Jared Torii</p>
+        <p>Flash Card Study Tool - Max You &amp; Jared Torii</p>
     </footer>
+
+    <script src="common.js"></script>
+    <script src="results.js"></script>
 </body>
 </html>

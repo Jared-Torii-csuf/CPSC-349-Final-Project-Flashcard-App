@@ -36,43 +36,19 @@
         </section>
 
         <section>
-            <h2>My Flashcard Sets</h2>
-            <div class="row">
-                <article class="set-card box">
-                    <h3>CPSC 349 - HTML</h3>
-                    <p>10 cards</p>
-                    <div class="progress-outer">
-                        <div class="progress-inner" style="width: 70%;">70%</div>
-                    </div>
-                    <p class="links">
-                        <a href="study.html" class="button">Study</a>
-                        <a href="quiz.html" class="button gray">Quiz</a>
-                    </p>
-                </article>
+            <div class="section-top">
+                <h2>My Flashcard Sets</h2>
+                <p class="links">
+                    <button id="editButton" class="button gray">Edit</button>
+                    <button id="cancelButton" class="button gray" style="display: none;">Cancel</button>
+                </p>
+            </div>
 
-                <article class="set-card box">
-                    <h3>CPSC 349 - CSS</h3>
-                    <p>8 cards</p>
-                    <div class="progress-outer">
-                        <div class="progress-inner" style="width: 25%;">25%</div>
-                    </div>
-                    <p class="links">
-                        <a href="study.html" class="button">Study</a>
-                        <a href="quiz.html" class="button gray">Quiz</a>
-                    </p>
-                </article>
+            <p id="homeMessage" class="message"></p>
 
-                <article class="set-card box">
-                    <h3>Spanish Vocab</h3>
-                    <p>15 cards</p>
-                    <div class="progress-outer">
-                        <div class="progress-inner" style="width: 100%;">100%</div>
-                    </div>
-                    <p class="links">
-                        <a href="study.html" class="button">Study</a>
-                        <a href="quiz.html" class="button gray">Quiz</a>
-                    </p>
-                </article>
+            <!-- Set cards are created by home.js -->
+            <div id="setList" class="set-list">
+                <p>Loading sets...</p>
             </div>
         </section>
 
@@ -84,26 +60,22 @@
                         <th>Set</th>
                         <th>Date</th>
                         <th>Score</th>
+                        <th>Details</th>
                     </tr>
                 </thead>
-                <tbody>
-                    <tr>
-                        <td>CPSC 349 - HTML</td>
-                        <td>10/06/2026</td>
-                        <td>8 / 10</td>
-                    </tr>
-                    <tr>
-                        <td>Spanish Vocab</td>
-                        <td>10/04/2026</td>
-                        <td>14 / 15</td>
-                    </tr>
+                <!-- Rows are created by home.js -->
+                <tbody id="scoreRows">
                 </tbody>
             </table>
+            <p id="noScores" style="display: none;">No quizzes taken yet. Your scores will show up here.</p>
         </section>
     </main>
 
     <footer>
-        <p>&copy; 2026 Flash Card Study Tool - Max You &amp; Jared Torii</p>
+        <p>Flash Card Study Tool - Max You &amp; Jared Torii</p>
     </footer>
+
+    <script src="common.js"></script>
+    <script src="home.js"></script>
 </body>
 </html>
